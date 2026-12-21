@@ -1,7 +1,7 @@
 # ****________Achievements________ ______Repository______****
 ## ***_____Only One Badge Unlock_____***
 # **__Only One Badge *I* got that is _QuickDraw_ Badge__** 
-### __I am **a Student** of B.Tech...._
+### __I am **a Student** of B.Tech....__
 ###  __None other than **__Vashu Rajak__**__
 ## **__Hello hello!!__**
 The basic purpose of this repository is to add fake contribution in the **_GitHub Account_** 
