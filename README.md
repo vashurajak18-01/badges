@@ -1,5 +1,5 @@
 # ******________Achievements________ _________Repository_________******
-## ***____Only One Badge Unlock_____***
+## ***____Only One Badge Unlock____***
 # **___Only One Badge *I* got that is _QuickDraw_ Badge___** 
 ### __I am **a Student** of B.Tech....__
 ###  __None other than **__Vashu Rajak__**__
